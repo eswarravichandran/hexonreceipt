@@ -1,0 +1,42 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 90vh;
+}
+.login-page div {
+    width: 40%;
+    background-color: rgb(0, 179, 179);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.login-page div label {
+    width: 30%;
+    color: white;
+    padding: 5px 10px;
+}
+.login-page div input {
+    width: 70%;
+    padding: 5px 10px;
+    outline: none;
+    border: none;
+}
+
+@media (max-width: 768px) {
+    .login-page div {
+        width: 70%;
+    }
+}
+
+@media (max-width: 600px) {
+    .login-page div {
+        width: 90%;
+    }
+}

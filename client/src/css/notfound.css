@@ -1,0 +1,41 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.notfound-center-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.notfound-center-img {
+    width: 40%;
+    height: 400px;
+}
+.notfound-cnt {
+    text-align: center;
+}
+.notfound-cnt a {
+    text-decoration: none;
+}
+
+@media (min-width: 600px) {
+    .notfound-center-img {
+        width: 90%;
+        height: 400px;
+    }
+}
+
+@media (min-width: 768px) {
+    .notfound-center-img {
+        width: 60%;
+        height: 400px;
+    }
+}
+
+@media (max-width: 600px) {
+    .notfound-center-img {
+        width: 80%;
+        height: 400px;
+    }
+}
